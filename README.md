@@ -2,7 +2,7 @@
 
 ArTTC-145K is a corpus of **145,053 Arabic tweets** in **ten topic categories**, built from 52 topic-focused public accounts on X (formerly Twitter). Each tweet is labeled by its source account, and two annotators reviewed the tweets and removed those inconsistent with their category. It accompanies the paper:
 
-> A. M. Qaroush and A. Eleyan, "A Large-Scale Corpus and Comparative Evaluation of Classical, Static-Embedding, and Transformer Models for Arabic Tweet Topic Classification," *IEEE Access*, 2026 (accepted). DOI: `https://doi.org/10.1109/ACCESS.2026.3757911`
+> A. M. Qaroush and A. Eleyan, "A Large-Scale Corpus and Comparative Evaluation of Classical, Static-Embedding, and Transformer Models for Arabic Tweet Topic Classification," *IEEE Access*, 2026 (accepted). DOI: <a href='https://doi.org/10.1109/ACCESS.2026.3757911'>10.1109/ACCESS.2026.3757911</a>
 
 The repository contains the corpus, the fixed data splits, the annotation guidelines and annotations, the code and configurations, and the test predictions of all evaluated models.
 
@@ -128,7 +128,7 @@ The five runs use seeds 1–5 on the same fixed splits. TF-IDF + SVM is determin
              Topic Classification},
   journal = {IEEE Access},
   year    = {2026},
-  doi     = {https://doi.org/10.1109/ACCESS.2026.3757911}
+  doi     = {doi.org/10.1109/ACCESS.2026.3757911}
 }
 ```
 
