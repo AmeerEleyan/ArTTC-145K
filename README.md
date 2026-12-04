@@ -58,8 +58,6 @@ ArTTC-145K/
 │   ├── models/                      # TF-IDF + SVM, FastText + BiLSTM, AraBERT, MARBERT
 │   ├── evaluation/
 │   └── configs/                     # selected hyperparameter configurations
-├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
@@ -113,10 +111,6 @@ The five runs use seeds 1–5 on the same fixed splits. TF-IDF + SVM is determin
 - **No user identifiers:** the released text contains no user handles or URLs.
 - **Scope:** the corpus represents predominantly MSA tweets from topic-focused accounts. It does not represent everyday conversational or dialect-rich Arabic.
 - **Platform terms:** users are responsible for complying with the X (Twitter) terms of service when using the data.
-
-## License
-
-`[LICENSE, e.g. CC BY 4.0 for the annotations and labels; code under MIT]`
 
 ## Citation
 
